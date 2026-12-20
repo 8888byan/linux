@@ -71,3 +71,7 @@ obj-y				+= keba/
 obj-y				+= amd-sbi/
 obj-$(CONFIG_MISC_RP1)		+= rp1/
 obj-$(CONFIG_INTEL_SSEI)	+= issei/
+
+
+##888my_linkedlist
+obj-m += bryan_linkedlist.o
